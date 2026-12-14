@@ -4,10 +4,7 @@ import pandas as pd
 import numpy as np 
 
 # HI-Small dataset location
-DATA_PATH = Path(
-    r"C:\Users\91996\Downloads\HI-Small_Trans\HI-Small_Trans.csv"
-)
-
+DATA_PATH = Path(__file__).resolve().parent.parent / "data" / "raw" / "HI-Small_Trans.csv"
 # Load dataset
 print("Loading HI-Small dataset...")
 df = pd.read_csv(DATA_PATH)
