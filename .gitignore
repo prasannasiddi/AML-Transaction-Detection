@@ -1,0 +1,25 @@
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Dataset files
+*.csv
+*.parquet
+*.xlsx
+*.zip
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Extracted and temporary files
+data/extracted/
+*.log
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
